@@ -22,10 +22,10 @@ SET_CTX[rep_count]=0
 before_rep() {
     count=$1
 
-    if ((count == reps))
-    then
-        play_vocab "last-one"
-    fi
+    # if ((count == reps))
+    # then
+        # play_vocab "last-one"
+    # fi
 }
 
 
