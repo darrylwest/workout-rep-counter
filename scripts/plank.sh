@@ -8,12 +8,12 @@ set -euo pipefail
 source "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/_common.sh"
 
 SET_CTX[id]=`txkey`
-SET_CTX[name]="60 second plank"
+SET_CTX[name]="80 second plank"
 SET_CTX[sets_target]=1
 SET_CTX[sets_delay]=120
 SET_CTX[sets_count]=0
 SET_CTX[rep_target]=1
-SET_CTX[rep_delay]=60
+SET_CTX[rep_delay]=80
 SET_CTX[rep_count]=0
 
 # re-implement run set to fix the iterator
