@@ -33,7 +33,7 @@ run_plank_set() {
     # just a guess...
     sleep_time=9.6
 
-    for ((i == 1; i <= 6; i++)) {
+    for ((i == 1; i <= 8; i++)) {
         sleep $sleep_time
 
         t=$((i * 10))
