@@ -51,6 +51,7 @@ all tracked activity.
 * [x] replace all "say" commands with afplay
 * [x] create a sets-app to run n named sets for an exercise with delays specified between reps
 * [x] create a config/context struct to hold exercise id, name, target rep count, actual rep count, rep delay, set count, set start time, set end time, 
+* [ ] create a script to prompt for 1) total steps, 2) walk/run miles and time
 * [ ] refactor for new commons
 * [ ] create workout-app-service block diagram and functional spec
 * [ ] replace all printf and terminal outputs with a write to socket or file to enable visual feedback from multiple viewers
